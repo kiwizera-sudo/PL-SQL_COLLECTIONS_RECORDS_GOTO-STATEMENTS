@@ -1,8 +1,8 @@
 # PL-SQL_COLLECTIONS_RECORDS_-_GOTO-STATEMENTS
 
-Name: NIYONKURU Nyirimpeta Yabesi
+Name: Kwizera Dieudonne
 
-Id: 27715
+Id: 27623
 
 course:Database Development with pl/sql
 
@@ -282,11 +282,4 @@ END;
 | **COLLECTIONS** | Store multiple values of the same type (like arrays) |
 | **BULK COLLECT** | Retrieves multiple rows into a collection efficiently |
 
----
-
-##  Author
-**NIYONKURU YABESI**  
-  
-
- *Assignment Date:* 2025  
- *Topic:* PL/SQL — GOTO Statement, Records, and Collections
+--
